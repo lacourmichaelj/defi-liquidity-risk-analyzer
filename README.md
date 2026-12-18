@@ -49,6 +49,7 @@ The following results are from the saved execution of the original notebook, usi
 
 The calibrated annual ETH volatility was 69.70%, and the annualized LP growth estimate was 10.79%. At a risk-aversion coefficient of 3.0, the mean-variance optimizer selected a 100% LP allocation. Despite its higher expected return and lower overall volatility, the modeled LP strategy exhibited greater downside tail risk than buy-and-hold, as measured by VaR and Expected Shortfall.
 
+![Simulated ETH price paths](figures/monte_carlo_simulation.png)
 ![Simulated portfolio return distributions](figures/return_distribution.png)
 
 ## Model assumptions
